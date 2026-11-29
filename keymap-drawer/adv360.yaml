@@ -53,9 +53,9 @@ layers:
     - LSHFT
     - t: ;
       s: ;
+    - Q
     - J
-    - F
-  - - Q
+  - - F
     - V
     - '&td_home_pgup'
     - '&td_end_pgdn'
