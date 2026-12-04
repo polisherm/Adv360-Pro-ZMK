@@ -56,8 +56,8 @@ svg .lbl { fill: var(--muted); font-family: var(--font-body); font-size: 12px; }
 
 <main>
   <header style="display:flex;flex-direction:column;gap:6px">
-    <h1>Adv360 キー配列（2026-11-20）</h1>
-    <p class="lead">左手の中指と薬指の下段で F と J を入れ替えた時点。キーの中の文字は、JIS 配列の Windows で実際に出る文字。小さい文字は Shift を押したときに出る文字か、長押しの役目。</p>
+    <h1>Adv360 キー配列（2026-12-04）</h1>
+    <p class="lead">左手の人差し指で V と K を入れ替えた時点。キーの中の文字は、JIS 配列の Windows で実際に出る文字。小さい文字は Shift を押したときに出る文字か、長押しの役目。</p>
   </header>
 
   <section class="card">
@@ -101,7 +101,7 @@ const layers = {
       [O,["Y"],["G"],["C"],["R"],["L"],["@","`"]],
       [O,["D"],["H"],["T"],["N"],["S"],["-","?"]],
       [null,["B"],["M"],["W"],["P"],["Z"],["Shift","","mod"]],
-      [null,null,["←","","new"],["↓","","new"],["↑","","new"],["→","","new"],["/","?","new"]]
+      [null,null,["←"],["↓"],["↑"],["→"],["/","?"]]
     ],
     thumbL: { top:[["Ctrl","","mod"],["Alt","","mod"]], tall:[["Del","長押 Fn","mod"],["Space","長押 Shift","mod"]], side:[["Home","2回:PgUp"],["無変換","長押 Cmd","mod"]] },
     thumbR: { top:[["Win","","mod"],["RAlt","","mod"]], tall:[["Enter","長押 Shift","mod"],["BS","長押 Fn","mod"]], side:[["End","2回:PgDn"],["変換","長押 Cmd","mod"]] }
@@ -111,15 +111,15 @@ const layers = {
       [["F12"],["F1"],["F2"],["F3"],["F4"],["F5"],["Kp","切替","mod"]],
       [[T],[T],[T],[T],[T],[T],O],
       [[T],["1"],["2"],["3"],["4"],["5"],O],
-      [[T],["!","","new"],["\"","","new"],["#","","new"],["$","","new"],["%","","new"],null],
+      [[T],["!"],["\""],["#"],["$"],["%"],null],
       [[T],[T],["^"],[T],[T],null,null]
     ],
     right: [
       [["Mod","","mod"],["F6"],["F7"],["F8"],["F9"],["F10"],["F11"]],
       [O,["^"],["~"],["*"],["+"],["="],[T]],
       [O,["6"],["7"],["8"],["9"],["0"],["-"]],
-      [null,["&","","new"],["'","","new"],["(","","new"],[")","","new"],[":","","new"],[T]],
-      [null,null,[T],[T],[T],["/","?","new"],[T]]
+      [null,["&"],["'"],["("],[")"],[":"],[T]],
+      [null,null,[T],[T],[T],["/","?"],[T]]
     ],
     thumbL: { top:[[T],[T]], tall:[["Fn","押さえる","mod"],[T]], side:[[T],[T]] },
     thumbR: { top:[[T],[T]], tall:[[T],["Fn","押さえる","mod"]], side:[[T],[T]] }
@@ -128,14 +128,14 @@ const layers = {
     left: [
       [O,O,O,O,O,O,O],
       [O,O,O,O,O,O,O],
-      [O,["全選択","","new"],["cut","","new"],["copy","","new"],["paste","","new"],["undo","","new"],["redo","","new"]],
+      [O,["全選択"],["cut"],["copy"],["paste"],["undo"],["redo"]],
       [O,O,O,O,O,O,null],
       [O,O,O,O,O,null,null]
     ],
     right: [
       [O,O,O,O,O,O,O],
       [O,O,O,O,O,O,O],
-      [["redo","","new"],["undo","","new"],["paste","","new"],["copy","","new"],["cut","","new"],["全選択","","new"],O],
+      [["redo"],["undo"],["paste"],["copy"],["cut"],["全選択"],O],
       [null,O,O,O,O,O,O],
       [null,null,O,O,O,O,O]
     ],
