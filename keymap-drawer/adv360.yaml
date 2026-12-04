@@ -21,7 +21,7 @@ layers:
     - INTERNATIONAL 1
     - ','
     - .
-    - K
+    - V
     - X
   - - PRINTSCREEN
     - ''
@@ -56,7 +56,7 @@ layers:
     - Q
     - J
   - - F
-    - V
+    - K
     - '&td_home_pgup'
     - '&td_end_pgdn'
     - B
